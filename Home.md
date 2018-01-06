@@ -1,0 +1,2 @@
+See the [LaserServer Wiki](https://github.com/ModellbahnFreak/LaserBeamer/wiki) for more information.
+([https://github.com/ModellbahnFreak/LaserBeamer/wiki](https://github.com/ModellbahnFreak/LaserBeamer/wiki))
